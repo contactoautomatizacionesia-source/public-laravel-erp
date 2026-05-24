@@ -21,6 +21,8 @@
 # Logs y debug
 *.log
 phpunit_*.txt
+.phpunit.result.cache
+*.tmp
 
 # IDE / OS
 .vscode/
